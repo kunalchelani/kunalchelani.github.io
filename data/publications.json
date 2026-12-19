@@ -1,0 +1,73 @@
+[
+  {
+    "title": "Obfuscation Based Privacy Preserving Representations are Recoverable Using Neighborhood Information",
+    "authors": ["Kunal Chelani*", "Assia Benbihi*", "Fredrik Kahl", "Torsten Sattler", "Zuzana Kukelova"],
+    "note": "* equal contribution",
+    "venue": "3DV 2025",
+    "teaser": "images/teasers/chelani2025obfuscation.jpg",
+    "teaserAlt": "Overview: obfuscated 3D points are recovered using neighborhood information",
+    "links": {
+      "paper": "https://arxiv.org/abs/2409.11536"
+    },
+    "bibtex": "@inproceedings{chelani2025obfuscation,\n  title     = {Obfuscation Based Privacy Preserving Representations are Recoverable Using Neighborhood Information},\n  author    = {Chelani, Kunal and Benbihi, Assia and Kahl, Fredrik and Sattler, Torsten and Kukelova, Zuzana},\n  booktitle = {International Conference on 3D Vision (3DV)},\n  pages     = {189--199},\n  year      = {2025}\n}"
+  },
+  {
+    "title": "EdgeGaussians: 3D Edge Mapping via Gaussian Splatting",
+    "authors": ["Kunal Chelani", "Assia Benbihi", "Torsten Sattler", "Fredrik Kahl"],
+    "venue": "WACV 2025",
+    "teaser": "images/teasers/chelani2025edgegaussians.jpg",
+    "teaserAlt": "EdgeGaussians pipeline: multi-view edge images to parametric 3D edges",
+    "links": {
+      "paper": "https://arxiv.org/abs/2409.12886",
+      "code": "https://github.com/kunalchelani/EdgeGaussians"
+    },
+    "bibtex": "@inproceedings{chelani2025edgegaussians,\n  title     = {EdgeGaussians: 3D Edge Mapping via Gaussian Splatting},\n  author    = {Chelani, Kunal and Benbihi, Assia and Sattler, Torsten and Kahl, Fredrik},\n  booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},\n  year      = {2025}\n}"
+  },
+  {
+    "title": "Privacy-Preserving Representations Are Not Enough: Recovering Scene Content From Camera Poses",
+    "authors": ["Kunal Chelani", "Torsten Sattler", "Fredrik Kahl", "Zuzana Kukelova"],
+    "venue": "CVPR 2023",
+    "teaser": "images/teasers/chelani2023poses.jpg",
+    "teaserAlt": "Objects positioned in a scene using only camera poses returned by a localization service",
+    "links": {
+      "paper": "https://arxiv.org/abs/2305.04603",
+      "code": "https://github.com/kunalchelani/ObjectPositioningFromPoses"
+    },
+    "bibtex": "@inproceedings{chelani2023privacy,\n  title     = {Privacy-Preserving Representations Are Not Enough: Recovering Scene Content From Camera Poses},\n  author    = {Chelani, Kunal and Sattler, Torsten and Kahl, Fredrik and Kukelova, Zuzana},\n  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  year      = {2023}\n}"
+  },
+  {
+    "title": "How Privacy-Preserving Are Line Clouds? Recovering Scene Details From 3D Lines",
+    "authors": ["Kunal Chelani", "Fredrik Kahl", "Torsten Sattler"],
+    "venue": "CVPR 2021",
+    "teaser": "images/teasers/chelani2021linecloud.jpg",
+    "teaserAlt": "Point clouds, line clouds, recovered points and images recovered from them",
+    "links": {
+      "paper": "https://arxiv.org/abs/2103.05086",
+      "code": "https://github.com/kunalchelani/Line2Point"
+    },
+    "bibtex": "@inproceedings{chelani2021linecloud,\n  title     = {How Privacy-Preserving Are Line Clouds? Recovering Scene Details From 3D Lines},\n  author    = {Chelani, Kunal and Kahl, Fredrik and Sattler, Torsten},\n  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  year      = {2021}\n}"
+  },
+  {
+    "title": "LiDAR-Camera Calibration using 3D-3D Point Correspondences",
+    "authors": ["Ankit Dhall", "Kunal Chelani", "Vishnu Radhakrishnan", "K. Madhava Krishna"],
+    "venue": "arXiv 2017",
+    "teaser": "images/teasers/dhall2017lidar.jpg",
+    "teaserAlt": "LiDAR scan of the calibration setup",
+    "links": {
+      "paper": "https://arxiv.org/abs/1705.09785",
+      "code": "https://github.com/ankitdhall/lidar_camera_calibration"
+    },
+    "bibtex": "@article{dhall2017lidar,\n  title   = {LiDAR-Camera Calibration using 3D-3D Point Correspondences},\n  author  = {Dhall, Ankit and Chelani, Kunal and Radhakrishnan, Vishnu and Krishna, K. Madhava},\n  journal = {arXiv preprint arXiv:1705.09785},\n  year    = {2017}\n}"
+  },
+  {
+    "title": "Towards Automated Floorplan Generation",
+    "authors": ["Kunal Chelani", "Chitturi Sidhartha", "Venu Madhav Govindu"],
+    "venue": "ICVGIP 2018",
+    "teaser": "images/teasers/chelani2018floorplan.jpg",
+    "teaserAlt": "Indoor point cloud with the detected ground plane, and segmented wall planes",
+    "links": {
+      "paper": "https://doi.org/10.1145/3293353.3293430"
+    },
+    "bibtex": "@inproceedings{chelani2018floorplan,\n  title     = {Towards Automated Floorplan Generation},\n  author    = {Chelani, Kunal and Sidhartha, Chitturi and Govindu, Venu Madhav},\n  booktitle = {Proceedings of the 11th Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)},\n  year      = {2018},\n  doi       = {10.1145/3293353.3293430}\n}"
+  }
+]

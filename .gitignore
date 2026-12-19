@@ -1,0 +1,7 @@
+# Files kept on your computer but never uploaded to GitHub.
+# ResumeKunal.pdf contains your phone number; the public CV goes in files/.
+ResumeKunal.pdf
+Kunal_pic.png
+# Paper PDFs: the site links to arXiv / the publisher instead (smaller repo,
+# always the latest version, no publisher copyright questions).
+papers/

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- about.html: education, teaching and awards. It shares css/style.css and js/main.js with the home page. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Kunal Chelani</title>
+  <meta name="description" content="Education, teaching and awards of Kunal Chelani.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Same nav as index.html. Plain HTML has no "include", so shared parts are copied
+       into each page; with only two pages that is simpler than adding a build tool. -->
+  <header class="hero-band">
+    <nav class="site-nav container" aria-label="Main">
+      <a class="logo" href="index.html">KC</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a class="button" href="files/Kunal_Chelani_CV.pdf" download>Download CV</a></li>
+      </ul>
+    </nav>
+    <div class="page-title container">
+      <h1>About</h1>
+      <p class="tagline">Education, teaching and awards. Full details in my <a href="files/Kunal_Chelani_CV.pdf" download>CV</a>.</p>
+    </div>
+  </header>
+
+  <main class="container about">
+    <section class="card" aria-labelledby="edu-title">
+      <h2 id="edu-title">Education</h2>
+      <ul class="timeline">
+        <li>
+          <span class="when">2020–2025</span>
+          <div>
+            <strong>PhD, 3D Computer Vision</strong>, Chalmers University of Technology
+            <p class="muted">Advisors: Torsten Sattler and Fredrik Kahl</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2017–2019</span>
+          <div><strong>M.Tech, Computer Science</strong>, Indian Institute of Science</div>
+        </li>
+        <li>
+          <span class="when">2011–2015</span>
+          <div><strong>B.E. (Honours), Computer Science</strong>, BITS Pilani, Hyderabad Campus</div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="teach-title">
+      <h2 id="teach-title">Teaching</h2>
+      <p class="muted">Teaching assistant at Chalmers University of Technology:</p>
+      <ul class="timeline">
+        <li><span class="when">2021–2024</span><div>Image Analysis</div></li>
+        <li><span class="when">2022–2024</span><div>3D Computer Vision</div></li>
+        <li><span class="when">2021, 2023, 2024</span><div>Deep Machine Learning</div></li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="awards-title">
+      <h2 id="awards-title">Awards</h2>
+      <ul class="timeline">
+        <li>
+          <span class="when">2024</span>
+          <div><strong>Outstanding Reviewer</strong>, ECCV 2024</div>
+        </li>
+        <li>
+          <span class="when">2024</span>
+          <div>
+            <strong>Runner-up</strong>, Structured Semantic 3D Reconstruction Challenge (S23DR)
+            <p class="muted">Urban Scene Modeling Workshop, CVPR 2024</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2019</span>
+          <div>
+            <strong>Gold Medal</strong>, Indian Institute of Science
+            <p class="muted">Highest GPA (9.0/10) in the graduating class</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">2017</span>
+          <div>
+            <strong>All India Rank 4</strong>, GATE Computer Science
+            <p class="muted">Among about 116,000 candidates</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © <span class="js-year">2026</span> Kunal Chelani
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
